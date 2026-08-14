@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const FloatingChatButton = () => {
     return (
         // মেইন কন্টেইনার যা স্ক্রিনের নিচে ফিক্সড থাকবে
-        <div className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-[100] flex items-center justify-center w-14 h-14 md:w-16 md:h-16">
+        <div className="fixed bottom-6 right-4 md:bottom-8 md:right-6 z-[100] flex items-center justify-center w-12 h-12 md:w-14 md:h-14">
 
             {/* পেছনের ব্রীদিং/পালসিং অ্যানিমেশন (স্মুথলি বড় ও ছোট হবে) */}
             <motion.div
