@@ -27,7 +27,7 @@ const CTASection = () => {
 
                     {/* WhatsApp Button */}
                     <a
-                        href="https://whatsapp.com/"
+                        href="https://wa.me/8801749392608?text=I'm%20interested%20in%20your%20services.%20Can%20you%20provide%20a%20quote?"
                         target="_blank"
                         rel="noreferrer"
                         className="btn border-none bg-gradient-to-r from-info to-success text-white rounded-xl px-8 capitalize font-semibold shadow-lg shadow-info/20 hover:scale-105 transition-transform"
@@ -39,8 +39,8 @@ const CTASection = () => {
                     </a>
 
                     {/* Email Button */}
-                    <Link
-                        to="mdoyeskuruni72@gmail.com"
+                    <a
+                        href="mailto:mdoyeskuruni72@gmail.com"
                         className="btn btn-outline border-base-300 text-base-content hover:bg-base-200 hover:border-info rounded-xl px-8 capitalize font-semibold bg-base-100 hover:scale-105 transition-transform"
                     >
                         <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -48,7 +48,7 @@ const CTASection = () => {
                             <path d="M2 4l10 8 10-8"></path>
                         </svg>
                         Send Email
-                    </Link>
+                    </a>
 
                 </div>
             </motion.div>

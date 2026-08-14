@@ -1,6 +1,7 @@
 import { Outlet, ScrollRestoration } from "react-router";
 import Navbar from './../components/navbar/Navbar';
 import Footer from './../components/footer/Footer';
+import FloatingChatButton from "../components/FloatingChatButton/FloatingChatButton";
 
 const RootLayout = () => {
     return (
@@ -11,6 +12,7 @@ const RootLayout = () => {
             <main>
                 <Outlet />
             </main>
+            <FloatingChatButton />
 
             <Footer />
 

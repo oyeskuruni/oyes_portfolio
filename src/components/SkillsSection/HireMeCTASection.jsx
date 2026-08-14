@@ -24,18 +24,15 @@ const HireMeCTASection = () => {
                 </p>
 
                 {/* Action Button */}
-                <button
-                    onClick={() => {
-                        // Add your routing or scroll logic here, e.g., scroll to contact form
-                        console.log("Navigate to Hire Me / Contact Form");
-                    }}
+                <a href="https://wa.me/8801749392608?text=I'm%20interested%20in%20your%20services.%20Can%20you%20provide%20a%20quote?"
+                    target="_blank"
                     className="btn border-none bg-gradient-to-r from-blue-500 to-emerald-400 text-white rounded-xl px-10 capitalize font-bold text-base shadow-lg shadow-blue-500/20 hover:scale-105 transition-transform"
                 >
                     Hire Me Now
                     <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                     </svg>
-                </button>
+                </a>
 
             </motion.div>
 

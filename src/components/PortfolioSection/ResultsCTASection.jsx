@@ -26,8 +26,7 @@ const ResultsCTASection = () => {
                 {/* Action Button */}
                 <button
                     onClick={() => {
-                        // Add your routing or scroll logic here
-                        console.log("Navigate to Contact or start project");
+                        window.location.href = '/contact';
                     }}
                     className="btn border-none bg-gradient-to-r from-blue-500 to-emerald-400 text-white rounded-xl px-10 capitalize font-bold text-base shadow-lg shadow-blue-500/20 hover:scale-105 transition-transform"
                 >
