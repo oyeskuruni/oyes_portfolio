@@ -77,14 +77,15 @@ const Navbar = () => {
                                 {link.name}
                             </NavLink>
                         ))}
-
-                        <Link
-                            to="/contact"
+                        <a
+                            href="https://wa.me/8801749392608"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             onClick={() => setOpen(false)}
                             className="btn btn-primary rounded-full w-full"
                         >
                             Contact Me
-                        </Link>
+                        </a>
                     </nav>
                 </div>
             )}
