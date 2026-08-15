@@ -20,7 +20,7 @@ const Navbar = () => {
             className="sticky top-0 left-0 z-50 w-full transition-all duration-300 bg-base-100/90 backdrop-blur-md border-b border-base-300"
         >
             <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-                <Link to="/" className="text-2xl font-black">
+                <Link to="/" className="text-2xl font-heading">
                     Oyes<span className="text-primary">Kuruni</span>
                 </Link>
 
