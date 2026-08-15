@@ -9,6 +9,8 @@ import About from "../../src/components/Home/About";
 import Skills from "../components/Home/Skills";
 import Services from "../components/Home/Services";
 import Blog from "../components/Home/Blog";
+import Privacy from "../Pages/PrivacyPolicy/Privacy";
+import TermsConditon from "../Pages/Terms_Conditon/TermsConditon";
 // import Reviews from "../Pages/Reviews/Reviews";
 
 
@@ -44,6 +46,14 @@ export const router = createBrowserRouter([
             {
                 path: "blog",
                 element: <Blog />,
+            },
+            {
+                path: "privacy-policy",
+                element: <Privacy />,
+            },
+            {
+                path: "terms",
+                element: <TermsConditon />,
             },
             {
                 path: "*",
