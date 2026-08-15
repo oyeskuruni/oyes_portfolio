@@ -41,18 +41,18 @@ const Hero = () => {
                 <motion.div className="flex flex-col items-start space-y-6" variants={containerVariants} initial="hidden" animate="visible">
 
                     {/* Availability Badge */}
-                    <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-base-300 bg-base-200 text-primary text-sm font-heading font-medium">
+                    <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-base-300 bg-base-200 text-primary text-sm font-heading shadow-[0_0_8px_currentColor]">
                         <motion.span animate={{ opacity: [1, 0.5, 1] }} transition={{ duration: 2, repeat: Infinity }} className="w-2 h-2 rounded-full bg-success shadow-[0_0_8px_currentColor]" />
                         Available for Projects
                     </motion.div>
 
                     {/* Heading */}
                     <motion.div variants={itemVariants} className="space-y-2">
-                        <h3 className="text-base-content/70 text-lg font-medium">Hi, I'm</h3>
-                        <h1 className="text-5xl md:text-6xl font-bold tracking-tight">
+                        <h3 className="text-base-content/70 text-lg font-heading">Hi, I'm</h3>
+                        <h1 className="text-5xl md:text-6xl font-heading tracking-tight">
                             Oyes Kuruni
                         </h1>
-                        <h2 className="text-2xl md:text-3xl font-semibold text-primary">
+                        <h2 className="text-2xl md:text-3xl font-heading font-semibold text-primary">
                             Google Business Profile & Ads Specialist
                         </h2>
                     </motion.div>

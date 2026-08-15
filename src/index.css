@@ -1,2 +1,12 @@
+/* ১. গুগল ফন্ট ইমপোর্ট */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap');
+
+/* ২. Tailwind এবং DaisyUI */
 @import "tailwindcss";
 @plugin "daisyui";
+
+/* ৩. ফন্ট সেটআপ (এটাই আপনার ফন্ট ঠিক করবে) */
+@theme {
+    --font-sans: "Inter", sans-serif;
+    --font-heading: "Syne", sans-serif;
+}
